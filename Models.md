@@ -1,5 +1,11 @@
 This page will document models used by the project.
 
+# Model Guidelines
+* Properties will have five columns: Property, Flag, Type, null?, Description.
+* Property names are written in PascalCase.
+* Type is specified using built-in C# types.
+
+
 # VisualNovel
 
 | Property         |   Type   | null? | Description                                                  |
