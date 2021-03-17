@@ -129,3 +129,31 @@ This page will document models used by the project.
 | Started  | Basic  |  string  | true  | YYYY-MM-DD                                                                                                                         |
 | Finished | Basic  |  string  | true  | YYYY-MM-DD                                                                                                                         |
 | Labels   | Labels | object[] | false | List of labels assigned to this VN entry, each object has the following fields:"id", integer, label ID"label", string, label name. |
+
+# Tag
+
+| Property    |       Type        | null? | Description                                                                                                                         |
+| :---------- | :---------------: | :---: | :---------------------------------------------------------------------------------------------------------------------------------- |
+| Id          |        int        | false | Tag ID                                                                                                                              |
+| Name        |      string       | false | Tag name                                                                                                                            |
+| Description |      string       | false | Can include formatting codes as described in d9#3.                                                                                  |
+| Meta        |       bool        | false | Whether this is a meta tag or not. This field only exists for backwards compatibility and is currently the inverse of "searchable". |
+| Searchable  |       bool        | false | Whether it's possible to filter VNs by this tag.                                                                                    |
+| Applicable  |       bool        | false | Whether this tag can be applied to VN entries.                                                                                      |
+| Vns         |        int        | false | Number of tagged VNs (including child tags)                                                                                         |
+| Cat         |      string       | false | Tag category/classification: "cont" for content, "ero" for sexual stuff, and "tech" for technical details.                          |
+| Aliases     |     string[]      | false | (Possibly empty) list of alternative names.                                                                                         |
+| Parents     | array of integers | false | List of parent tags (empty for root tags).                                                                                          |
+
+# Trait
+
+| Property    |   Type   | null? | Description                                                                                                                           |
+| :---------- | :------: | :---: | :------------------------------------------------------------------------------------------------------------------------------------ |
+| Id          |   int    | false | Trait ID                                                                                                                              |
+| Name        |  string  | false | Trait name                                                                                                                            |
+| Description |  string  | false | Can include formatting codes as described in d9#3.                                                                                    |
+| Meta        |   bool   | false | Whether this is a meta trait or not. This field only exists for backwards compatibility and is currently the inverse of "searchable". |
+| Searchable  |   bool   | false | Whether it's possible to filter characters by this trait.                                                                             |
+| Applicable  |   bool   | false | Whether this trait can be applied to character entries.                                                                               |
+| Chars       |   int    | false | Number of characters on which this trait and any child traits is used.                                                                |
+| Aliases     | string[] | false | (Possibly empty) list of alternative names.                                                                                           |
